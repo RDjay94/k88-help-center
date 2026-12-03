@@ -217,6 +217,102 @@ window.K88_CONTENT = {
       ]
     },
 
+    /* ===== MANUAL DEPOSIT ===== */
+    {
+      id: "manual-deposit",
+      category: "wallet",
+      icon: "receipt",
+      video: { en: "videos/manual-deposit-en.mp4", ne: "videos/manual-deposit-ne.mp4" },
+      duration: "0:54",
+      en: {
+        title: "How to Make a Manual Deposit",
+        summary: "Download the QR, pay from your bank app, then upload the receipt.",
+        intro: "Manual deposit lets you pay the Kyasino88 QR from your own bank app. Save the QR, make the payment, then come back and upload your receipt so we can credit your balance."
+      },
+      ne: {
+        title: "म्यानुअल डिपोजिट कसरी गर्ने",
+        summary: "QR डाउनलोड गर्नुहोस्, बैंक एपबाट तिर्नुहोस्, अनि रसिद अपलोड गर्नुहोस्।",
+        intro: "म्यानुअल डिपोजिटमा तपाईं आफ्नै बैंक एपबाट Kyasino88 को QR मा भुक्तानी गर्नुहुन्छ। QR सेभ गर्नुहोस्, भुक्तानी गर्नुहोस्, त्यसपछि फर्केर रसिद अपलोड गर्नुहोस् — अनि ब्यालेन्स थपिन्छ।"
+      },
+      steps: [
+        { img: "step-01.jpg",
+          en: { title: "Tap Deposit", desc: "Open the Kyasino88 app and tap the Deposit button at the bottom of the lobby." },
+          ne: { title: "Deposit थिच्नुहोस्", desc: "Kyasino88 एप खोलेर लबीको तल रहेको Deposit बटन थिच्नुहोस्।" } },
+        { img: "step-02.jpg",
+          en: { title: "Select Manual", desc: "Choose Manual on the left, then check the payment bank, account name and account number shown." },
+          ne: { title: "Manual छान्नुहोस्", desc: "बायाँतिर Manual छान्नुहोस्, अनि देखिएको बैंक, खाताको नाम र खाता नम्बर जाँच्नुहोस्।" } },
+        { img: "step-03.jpg",
+          en: { title: "Tap Download QR", desc: "Tap Download QR to save the payment QR code to your phone. You'll see ‘Download Successful’." },
+          ne: { title: "Download QR थिच्नुहोस्", desc: "भुक्तानीको QR कोड फोनमा सेभ गर्न Download QR थिच्नुहोस्। ‘Download Successful’ देखिन्छ।" } },
+        { img: "step-04.jpg",
+          en: { title: "Pay with your bank app", desc: "Open your bank app, pay using the saved QR code, and save the payment receipt. See the ‘How to Pay with Your Bank App’ guide for each step." },
+          ne: { title: "बैंक एपबाट भुक्तानी गर्नुहोस्", desc: "आफ्नो बैंक एप खोलेर सेभ गरेको QR कोडबाट भुक्तानी गर्नुहोस् र रसिद सेभ गर्नुहोस्। हरेक चरणका लागि ‘बैंक एपबाट कसरी तिर्ने’ गाइड हेर्नुहोस्।" } },
+        { img: "step-05.jpg",
+          en: { title: "Choose the same amount", desc: "Back in Kyasino88, select the same amount you paid in your bank app." },
+          ne: { title: "तिरेकै रकम छान्नुहोस्", desc: "फेरि Kyasino88 मा आएर, बैंक एपबाट तिरेकै रकम छान्नुहोस्।" } },
+        { img: "step-06.jpg",
+          en: { title: "Tap Upload Receipt", desc: "Next to Receipt, tap the Upload Receipt button." },
+          ne: { title: "Upload Receipt थिच्नुहोस्", desc: "Receipt को छेउमा रहेको Upload Receipt बटन थिच्नुहोस्।" } },
+        { img: "step-07.jpg",
+          en: { title: "Choose Folder", desc: "Choose Folder and select your payment screenshot — or choose Camera to take a photo of the receipt." },
+          ne: { title: "Folder छान्नुहोस्", desc: "Folder छानेर आफ्नो भुक्तानीको स्क्रिनसट छान्नुहोस् — वा Camera छानेर रसिदको फोटो खिच्नुहोस्।" } },
+        { img: "step-08.jpg",
+          en: { title: "Tap Submit", desc: "Check that the receipt file is attached, then tap Submit." },
+          ne: { title: "Submit थिच्नुहोस्", desc: "रसिदको फाइल जोडिएको छ कि छैन जाँचेर Submit थिच्नुहोस्।" } },
+        { img: "step-09.jpg",
+          en: { title: "Deposit submitted", desc: "You'll see a confirmation with your request number. Your balance is credited once the payment is verified." },
+          ne: { title: "डिपोजिट पेश भयो", desc: "अनुरोध नम्बरसहित पुष्टि सन्देश देखिन्छ। भुक्तानी प्रमाणित भएपछि तपाईंको ब्यालेन्स थपिन्छ।" } }
+      ]
+    },
+
+    /* ===== BANK DEPOSIT (pay the QR in your bank app) ===== */
+    {
+      id: "bank-deposit",
+      category: "wallet",
+      icon: "bank",
+      video: { en: "videos/bank-deposit-en.mp4", ne: "videos/bank-deposit-ne.mp4" },
+      duration: "0:57",
+      en: {
+        title: "How to Pay with Your Bank App",
+        summary: "Pay the Kyasino88 QR from your mobile banking app and save the receipt.",
+        intro: "This is the bank-app half of a manual deposit. Load the QR you downloaded from Kyasino88, confirm the payment, and keep the receipt to upload. Your bank app may look a little different, but the steps are the same."
+      },
+      ne: {
+        title: "बैंक एपबाट कसरी तिर्ने",
+        summary: "आफ्नो मोबाइल बैंकिङ एपबाट Kyasino88 को QR मा तिर्नुहोस् र रसिद सेभ गर्नुहोस्।",
+        intro: "यो म्यानुअल डिपोजिटको बैंक एपतर्फको भाग हो। Kyasino88 बाट डाउनलोड गरेको QR खोल्नुहोस्, भुक्तानी पुष्टि गर्नुहोस्, र अपलोड गर्न रसिद राख्नुहोस्। तपाईंको बैंक एप अलि फरक देखिन सक्छ, तर चरणहरू उही हुन्।"
+      },
+      steps: [
+        { img: "step-01.jpg",
+          en: { title: "Tap the QR scan button", desc: "Open your mobile banking app and tap the QR scan button." },
+          ne: { title: "QR स्क्यान बटन थिच्नुहोस्", desc: "आफ्नो मोबाइल बैंकिङ एप खोलेर QR स्क्यान बटन थिच्नुहोस्।" } },
+        { img: "step-02.jpg",
+          en: { title: "Open your gallery", desc: "On the scanner, tap the gallery icon to open your photos." },
+          ne: { title: "ग्यालरी खोल्नुहोस्", desc: "स्क्यानरमा ग्यालरी आइकन थिचेर आफ्ना फोटोहरू खोल्नुहोस्।" } },
+        { img: "step-03.jpg",
+          en: { title: "Choose the Kyasino88 QR", desc: "Pick the QR code you downloaded from Kyasino88, then tap the tick to confirm." },
+          ne: { title: "Kyasino88 QR छान्नुहोस्", desc: "Kyasino88 बाट डाउनलोड गरेको QR कोड छान्नुहोस्, अनि ठीक चिन्ह थिच्नुहोस्।" } },
+        { img: "step-04.jpg",
+          en: { title: "Check the merchant name", desc: "Make sure the merchant name matches the Account Name shown on the Kyasino88 deposit page." },
+          ne: { title: "मर्चेन्टको नाम जाँच्नुहोस्", desc: "मर्चेन्टको नाम Kyasino88 को डिपोजिट पेजमा देखिएको Account Name सँग मिल्छ कि मिल्दैन जाँच्नुहोस्।" } },
+        { img: "step-05.jpg",
+          en: { title: "Enter the amount", desc: "Type the deposit amount, add a remark, and tap Continue." },
+          ne: { title: "रकम हाल्नुहोस्", desc: "डिपोजिट रकम टाइप गर्नुहोस्, रिमार्क्स लेख्नुहोस्, र Continue थिच्नुहोस्।" } },
+        { img: "step-06.jpg",
+          en: { title: "Verify and tap Proceed", desc: "Review the merchant, amount and account, then tap Proceed." },
+          ne: { title: "जाँचेर Proceed थिच्नुहोस्", desc: "मर्चेन्ट, रकम र खाता जाँचेर Proceed थिच्नुहोस्।" } },
+        { img: "step-07.jpg",
+          en: { title: "Enter your PIN", desc: "Enter your transaction PIN to approve the payment. Never share this PIN with anyone." },
+          ne: { title: "आफ्नो PIN हाल्नुहोस्", desc: "भुक्तानी स्वीकृत गर्न आफ्नो ट्रान्जेक्सन PIN हाल्नुहोस्। यो PIN कसैलाई नदिनुहोस्।" } },
+        { img: "step-08.jpg",
+          en: { title: "Save the receipt", desc: "When you see Transaction Success, download the receipt or take a screenshot." },
+          ne: { title: "रसिद सेभ गर्नुहोस्", desc: "Transaction Success देखिएपछि रसिद डाउनलोड गर्नुहोस् वा स्क्रिनसट लिनुहोस्।" } },
+        { img: "step-09.jpg",
+          en: { title: "Upload it in Kyasino88", desc: "Return to Kyasino88 and tap Upload Receipt to finish — see the ‘How to Make a Manual Deposit’ guide." },
+          ne: { title: "Kyasino88 मा अपलोड गर्नुहोस्", desc: "Kyasino88 मा फर्केर Upload Receipt थिचेर डिपोजिट पूरा गर्नुहोस् — ‘म्यानुअल डिपोजिट कसरी गर्ने’ गाइड हेर्नुहोस्।" } }
+      ]
+    },
+
     /* ===== WITHDRAW ===== */
     {
       id: "withdraw",

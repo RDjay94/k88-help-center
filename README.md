@@ -14,6 +14,8 @@ Bilingual (English / नेपाली) video-tutorial site for **Kyasino88** �
 | How to Download | Get Started | 6 |
 | How to Register | Get Started | 6 |
 | How to Deposit (FonePay / bank QR) | Wallet | 7 |
+| How to Make a Manual Deposit (QR + upload receipt) | Wallet | 9 |
+| How to Pay with Your Bank App (animated bank-app walkthrough) | Wallet | 9 |
 | How to Withdraw | Wallet | 6 |
 | How to Play | Playing | 6 |
 | How to Refer & Earn | Rewards | 5 |
